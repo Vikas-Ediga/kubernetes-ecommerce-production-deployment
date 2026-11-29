@@ -94,10 +94,8 @@ kubectl get hpa
 ### 7. Access Application
 
 ```bash
-kubectl port-forward service/cloudcart-service 8081:80
+kubectl port-forward service/cloudcart-service 8082:80
 ```
-
-Open: http://localhost:8082
 
 ## 🧪 Testing
 
