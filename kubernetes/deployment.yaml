@@ -1,0 +1,52 @@
+
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: cloudcart-deployment
+  labels:
+    app: cloudcart
+
+spec:
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: cloudcart
+
+  template:
+    metadata:
+      labels:
+        app: cloudcart
+
+    spec:
+      containers:
+        - name: cloudcart
+          image: cloudcart:v1
+          imagePullPolicy: IfNotPresent
+
+          ports:
+            - containerPort: 80
+
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "64Mi"
+            limits:
+              cpu: "200m"
+              memory: "128Mi"
+
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 10
+            periodSeconds: 10
+
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 5
+            periodSeconds: 5
