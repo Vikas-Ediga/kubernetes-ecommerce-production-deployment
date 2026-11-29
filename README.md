@@ -97,7 +97,7 @@ kubectl get hpa
 kubectl port-forward service/cloudcart-service 8081:80
 ```
 
-Open: http://localhost:8081
+Open: http://localhost:8082
 
 ## 🧪 Testing
 
