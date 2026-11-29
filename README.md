@@ -118,6 +118,17 @@ Open: http://localhost:8082
 - Resource management
 - Rolling updates
 
+## 📸 Project Screenshots
+
+### CloudCart Website
+![CloudCart Website](screenshots/cloudcart-website.png)
+
+### Kubernetes Pods
+![Kubernetes Pods](screenshots/kubernetes-pods.png)
+
+### Horizontal Pod Autoscaler
+![Kubernetes HPA](screenshots/kubernetes-hpa.png)
+
 ## 👨‍💻 Author
 
 **Vikas N D**
